@@ -19,11 +19,11 @@
 # Change the file extension to match the format (.xml for XML, etc...)
 #
 ###
-title: "TODO - Your title"
-abbrev: "TODO - Abbreviation"
+title: "Fast Network Notifications Problem Statement"
+abbrev: "FANN Problem Statement"
 category: info
 
-docname: draft-todo-yourname-protocol-latest
+docname: draft-ietf-fann-problem-statement-latest
 submissiontype: IETF  # also: "independent", "editorial", "IAB", or "IRTF"
 number:
 date:
