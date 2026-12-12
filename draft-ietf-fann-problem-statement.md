@@ -9,19 +9,19 @@ number:
 date:
 consensus: true
 v: 3
-area: AREA
-workgroup: WG Working Group
+area: "Routing"
+workgroup: "Fast Network Notifications"
 keyword:
  - next generation
  - unicorn
  - AI-native
 venue:
-  group: WG
-  type: Working Group
-  mail: WG@example.com
-  arch: https://example.com/WG
-  github: USER/REPO
-  latest: https://example.com/LATEST
+  group: "Fast Network Notifications"
+  type: "Working Group"
+  mail: "fann@ietf.org"
+  arch: "https://mailarchive.ietf.org/arch/browse/fann"
+  github: "ietf-wg-fann/draft-ietf-fann-problem-statement"
+  latest: "https://ietf-wg-fann.github.io/draft-ietf-fann-problem-statement/draft-ietf-fann-problem-statement.html"
 
 author:
  -
