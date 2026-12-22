@@ -24,7 +24,7 @@ venue:
   latest: "https://ietf-wg-fann.github.io/draft-ietf-fann-problem-statement/draft-ietf-fann-problem-statement.html"
 
 author:
-- 
+-
   fullname: Jie Dong
   organization: Huawei Technologies
   email: jie.dong@huawei.com
