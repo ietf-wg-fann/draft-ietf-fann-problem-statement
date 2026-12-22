@@ -55,7 +55,7 @@ author:
   fullname: Rui Zhuang
   organization: China Mobile
   email: zhuangruiyjy@chinamobile.com
--   
+-
   fullname: Ran Pang
   organization: China Unicom
   email: pangran@chinaunicom.cn
