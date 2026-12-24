@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-22T05:55:51.927133+00:00",
+  "timestamp": "2026-12-24T05:21:18.816764+00:00",
   "repo": "ietf-wg-fann/draft-ietf-fann-problem-statement",
   "labels": [
     {
@@ -61,24 +61,26 @@
       "id": "PR_kwDOWQ3F488AAAABWoFQZA",
       "title": "Update FANN problem statements to the content in version -01.",
       "url": "https://github.com/ietf-wg-fann/draft-ietf-fann-problem-statement/pull/1",
-      "state": "OPEN",
+      "state": "MERGED",
       "author": "jie-dong",
       "authorAssociation": "COLLABORATOR",
       "assignees": [],
       "labels": [],
       "body": "This update is to align the github version with draft-ietf-fann-problem-statements-01. ",
       "createdAt": "2026-12-14T02:51:20Z",
-      "updatedAt": "2026-12-14T02:51:44Z",
+      "updatedAt": "2026-12-22T12:24:20Z",
       "baseRepository": "ietf-wg-fann/draft-ietf-fann-problem-statement",
       "baseRefName": "main",
       "baseRefOid": "57f3ff09e62fde02e1167ff5296d76c7c1046ad6",
       "headRepository": "ietf-wg-fann/draft-ietf-fann-problem-statement",
       "headRefName": "jie-dong-patch-1",
-      "headRefOid": "2733775e5027fa3210369e8c8143aba1baeee70e",
-      "closedAt": null,
-      "mergedAt": null,
-      "mergedBy": null,
-      "mergeCommit": null,
+      "headRefOid": "ad96c5b3a5cf3ac290c52a7584980dc584bd2bc6",
+      "closedAt": "2026-12-22T12:24:20Z",
+      "mergedAt": "2026-12-22T12:24:20Z",
+      "mergedBy": "jie-dong",
+      "mergeCommit": {
+        "oid": "0fd0ce753623bf7acd35ecdf49dd0cd99a5f9617"
+      },
       "comments": [],
       "reviews": [
         {
@@ -87,7 +89,7 @@
             "abbreviatedOid": "2733775"
           },
           "author": "github-actions",
-          "authorAssociation": "NONE",
+          "authorAssociation": "CONTRIBUTOR",
           "state": "COMMENTED",
           "body": "",
           "createdAt": "2026-12-14T02:51:44Z",
@@ -104,6 +106,26 @@
               "body": "````suggestion\n-\n````",
               "createdAt": "2026-12-14T02:51:44Z",
               "updatedAt": "2026-12-14T02:51:44Z"
+            }
+          ]
+        },
+        {
+          "id": "PRR_kwDOWQ3F488AAAABgQg_TA",
+          "commit": {
+            "abbreviatedOid": "f5a628b"
+          },
+          "author": "github-actions",
+          "authorAssociation": "CONTRIBUTOR",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-12-22T12:23:44Z",
+          "updatedAt": "2026-12-22T12:23:44Z",
+          "comments": [
+            {
+              "originalPosition": 21,
+              "body": "````suggestion\n-\n````",
+              "createdAt": "2026-12-22T12:23:44Z",
+              "updatedAt": "2026-12-22T12:23:44Z"
             }
           ]
         }
